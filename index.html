@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bạn đã bị hack máy</title>
+  <style>
+    html,body {
+      height:100%;
+      margin:0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at 10% 10%, #0f0c29, #302b63 40%, #24243e 100%);
+      color:#fff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .card {
+      text-align:center;
+      padding:30px;
+      border-radius:12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      backdrop-filter: blur(4px);
+      max-width:720px;
+      width:90%;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    h1 {
+      font-size:48px;
+      margin:0 0 10px 0;
+      letter-spacing:1px;
+      color: #ff4d4d;
+      text-shadow: 0 2px 12px rgba(255,0,0,0.15);
+      animation: pulse 1s infinite;
+    }
+    p {
+      margin:0 0 20px 0;
+      color: #f0f0f0;
+      opacity:0.95;
+    }
+    .btns {
+      display:flex;
+      gap:12px;
+      justify-content:center;
+    }
+    button {
+      padding:10px 18px;
+      border-radius:8px;
+      border: none;
+      cursor:pointer;
+      font-weight:600;
+      font-size:14px;
+    }
+    .btn-ok {
+      background: #2ecc71;
+      color:#04250f;
+    }
+    .btn-scare {
+      background: #e74c3c;
+      color:#fff;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); filter: drop-shadow(0 0 0 rgba(255,77,77,0)); }
+      50% { transform: scale(1.03); filter: drop-shadow(0 10px 30px rgba(255,0,0,0.12)); }
+      100% { transform: scale(1); filter: drop-shadow(0 0 0 rgba(255,77,77,0)); }
+    }
+    .subtle {
+      margin-top:14px;
+      font-size:13px;
+      opacity:0.8;
+      color:#ddd;
+    }
+  </style>
+</head>
+<body>
+  <div class="card" role="dialog" aria-labelledby="title">
+    <h1 id="title">Bạn đã bị hack máy</h1>
+    <p>Hệ thống phát hiện có truy cập trái phép. Tất cả dữ liệu có thể bị rò rỉ.</p>
+
+    <div class="btns">
+      <button class="btn-ok" onclick="ack()">Mình ổn</button>
+      <button class="btn-scare" onclick="more()">Xem chi tiết</button>
+    </div>
+
+    <div id="extra" class="subtle" style="display:none;">
+      <p><strong>Chi tiết:</strong> Bảo Mật Bị Khai Thác Thành Công.</p>
+      <p>Địa Chỉ Đã Bị Lộ Đắk Lắk VN</p>
+    </div>
+  </div>
+
+  <script>
+    function ack() {
+      // ẩn thông báo, hiển thị lời nhẹ nhàng
+      document.getElementById('title').textContent = ' Thông Tin Máy IPhone ## ';
+      document.querySelector('p').textContent = ' Đã Lấy Dữ Liệu Máy Từ Hệ Thống‼️';
+      document.getElementById('extra').style.display = 'block';
+    }
+    function more() {
+      // hiển thị thông tin chi tiết giả (vẫn an toàn)
+      document.getElementById('extra').style.display = 'block';
+      alert('Bạn Đã Bị Dính Virus Hentai Của Sex Roblox!');
+    }
+  </script>
+</body>
+</html>
